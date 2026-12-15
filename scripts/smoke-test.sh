@@ -2,6 +2,7 @@
 # Launches a disposable fixture app; does not change login items or Hush configuration.
 set -euo pipefail
 cd "${0:A:h:h}"
+./scripts/check-main-workflow.sh
 qa="$PWD/build/smoke"
 mkdir -p "$qa/Probe.app/Contents/MacOS" "$PWD/build/ModuleCache.noindex"
 cp IntegrationTests/Probe-Info.plist "$qa/Probe.app/Contents/Info.plist"

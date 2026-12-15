@@ -47,6 +47,8 @@ A lightweight native macOS menu bar app for quiet, ordered app launches with per
 最低目标为 macOS 13。当前已在本机 Apple Silicon 环境构建和验证；macOS 13 真机、Intel 真机和真实注销/重新登录仍需验收。当前应用为本地临时签名，未使用 Developer ID 签名或 Apple 公证，不代表可直接面向外部分发。
 
 ## 开发
+项目协作遵守根目录 [AGENTS.md](AGENTS.md) 和 [Harness 工作流](harness/OPC_WORKFLOW.md)：默认只在现有主工作目录的 `main` 开发、迭代与维护；创建分支或 worktree 必须分别获得用户针对当前任务的明确授权。开工、恢复与交付前执行 `./scripts/check-main-workflow.sh`。
+
 使用 Xcode 打开 `Hush.xcodeproj`。无需安装依赖；`project.yml` 是工程生成源，修改项目结构后可执行 `xcodegen generate`。
 
 ```sh

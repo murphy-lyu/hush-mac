@@ -2,6 +2,7 @@
 # Isolated window: in-memory config, no real app launches or login-item APIs.
 set -euo pipefail
 cd "${0:A:h:h}"
+./scripts/check-main-workflow.sh
 qa="$PWD/build/ui-regression/Regression.app"
 mkdir -p "$qa/Contents/MacOS" "$PWD/build/ModuleCache.noindex"
 cat > "$qa/Contents/Info.plist" <<'PLIST'
